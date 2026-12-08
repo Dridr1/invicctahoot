@@ -168,7 +168,7 @@ p {
   border-radius: var(--raio);
   background: var(--marfim);
   color: var(--marinho);
-  border-left: 4px solid var(--oliva);
+  border: 2px solid var(--oliva);
   font-size: 0.95rem;
 }
 .badge {
