@@ -1,0 +1,14 @@
+# Alternativa ao build pack "Dockerfile" no Coolify. A porta não é publicada no host: o Traefik do
+# Coolify chega pelo "expose". Para testar local, veja o README (docker run -p 3000:3000).
+services:
+  hoot:
+    build: .
+    restart: unless-stopped
+    environment:
+      - HOOT_PIN=${HOOT_PIN:-}
+    volumes:
+      - hoot-dados:/data
+    expose:
+      - "3000"
+volumes:
+  hoot-dados:

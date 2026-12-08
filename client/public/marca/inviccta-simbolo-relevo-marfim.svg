@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 130" width="2100" height="1950">
+  <defs><linearGradient id="fx-g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FBF8F1" /><stop offset=".55" stop-color="#F5F0E6" /><stop offset="1" stop-color="#E5DED1" /></linearGradient><filter id="fx-f" x="-12%" y="-15%" width="124%" height="135%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="0.546" result="blur" /><feOffset in="blur" dx="0.312" dy="0.8450000000000001" result="off" /><feFlood flood-color="#08131E" flood-opacity=".42" /><feComposite in2="off" operator="in" result="shadow" /><feOffset in="SourceAlpha" dy="0.26" result="shift" /><feComposite in="SourceAlpha" in2="shift" operator="out" result="edge" /><feFlood flood-color="#FFFFFF" flood-opacity=".36" /><feComposite in2="edge" operator="in" result="light" /><feMerge><feMergeNode in="shadow" /><feMergeNode in="SourceGraphic" /><feMergeNode in="light" /></feMerge></filter></defs><g filter="url(#fx-f)"><g fill="url(#fx-g)" transform="translate(-245.0, -0.8) scale(1.40)">
+      <path d="M220 16 L222 12 L228 12 L230 16 Z" />
+      <rect x="204" y="18" width="42" height="3.5" rx="0.5" />
+      <rect x="207.5" y="23.5" width="35" height="3.5" rx="0.5" />
+      <rect x="211" y="29" width="28" height="3.5" rx="0.5" />
+      <rect x="214.5" y="34.5" width="21" height="3.5" rx="0.5" />
+      <path d="M215 40 H223 V77.2 H211 Q214 60 215 40 Z" />
+      <path d="M227 40 H235 Q236 60 239 77.2 H227 Z" />
+      <rect x="209" y="78.5" width="32" height="3.5" rx="0.5" />
+  </g>
+</g></svg>
